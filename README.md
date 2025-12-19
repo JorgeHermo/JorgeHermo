@@ -1,4 +1,3 @@
-# 💫 About Me:
 Desarrollador full-stack con foco en Laravel, Livewire y ecosistemas modernos de PHP, gestionando además equipos y proyectos de software como Project Manager.
 
 
